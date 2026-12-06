@@ -1,0 +1,85 @@
+
+{    
+  
+  "hero_bg": "https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/th.webp",
+  "ad_config": {
+    "enabled": true,
+    "ad_url": "",
+    "interval_minutes": 50,
+    "max_ads_per_day": 10,
+    "skip_seconds": 7
+  },
+
+  "app_update": {
+    "versionCode": 1,
+    "versionName": "1.0.0",
+    "downloadUrl": "https://example.com/KashurStb.apk",
+    "releaseNotes": "Faster HLS/DASH playback\n• Improved TV remote support\n• Better player controls\n• Bug fixes and stability improvements",
+    "forceUpdate": false,
+    "minSupportedVersion": 1
+  },
+
+  "sections": [
+    {
+      "type": "playlist",
+      "name": "PANCHAYAT S5",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPAuredIEY3mJFAea-W-rsDCRa0pfGczWW78tLo4OSrMFgZAAv1jHuvQA&s=10",
+      "url": "https://kashurstb.pages.dev/kashurstb/ps5.m3u"
+    },
+    {
+      "type": "playlist",
+      "name": "LIVE EVENTS",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmMFYALx6E8lhAdx0aaFBpV-CIWEqBFrie9diz9ZOK9A&s=10",
+      "url": "https://df6d.short.gy/ccxcvm.m3u"
+    },
+    {
+      "type": "playlist",
+      "name": "SPORTS CHI",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4XLofd8XbrnsnAQa2BIj2407xbxjSr_Wj4vj6Q4tEZ0FON89HzQ3tKds7&s=10",
+      "url": "https://raw.githubusercontent.com/ndkhoams/iptv/refs/heads/main/thethao.m3u"
+    },
+    {
+      "type": "playlist",
+      "name": "SAMSUNG TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStV9_vIoxgMj20dV1-16Wondtsqw_fXESvVJ6uXIAIOHgzLoFXA4A86oQ&s=10",
+      "url": "https://github.com/mazinkaiser65/m3u-playlists/raw/refs/heads/main/playlists/samsungtvplus_all.m3u"
+    },
+    {
+      "type": "playlist",
+      "name": "GH TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ60pYiU6eHdqB4Sognre35uOA4YkXKxG0tNGAfmPC1v9uhCp9qj2nXuMM&s=10",
+      "url": "https://raw.githubusercontent.com/RickLlamador/iptvchannel/refs/heads/main/alltvgh.m3u"
+    },
+     {
+      "type": "playlist",
+      "name": "CHINESE",
+      "logo": "https://thumbs.dreamstime.com/b/iptv-badge-icon-logo-vector-stock-illustration-180182437.jpg",
+      "url": "https://raw.githubusercontent.com/wei90812/iptv-api/refs/heads/master/output/result.m3u"
+    },
+    {
+      "type": "playlist",
+      "name": "TAMIL StB",
+      "logo": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sun_TV_Logo_2026.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+      "url": "https://kashurstb.pages.dev/amairaM3u/vttmilv"
+    },
+     {
+      "type": "playlist",
+      "name": "SPORTS S2",
+      "logo": "https://blogassets.airtel.in/wp-content/uploads/2022/03/smart-TV-options-scaled.jpg",
+      "url": "https://df6d.short.gy/xcsport.m3u"
+    },
+    {
+      "type": "playlist",
+      "name": "JIO TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfgdl8rtrfcKW_0MjUPEluCrNXo03BUg4CUJZGAWs22Q&s",
+      "url": "https://jiobkl.ytzinadabaad.workers.dev/"
+    },
+   
+    {
+      "type": "web",
+      "name": "BIGGBOSS",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf3ue3_oLUQRml9ae82TPx1-WJIQF2UjWB3VKQJ_lwcw&s",
+      "url": "https://playdrive.vip/e/AQATj7UAAr667g/s-20/"
+    }
+  ]
+}
