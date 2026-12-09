@@ -73,12 +73,7 @@
       "name": "JIO TV",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfgdl8rtrfcKW_0MjUPEluCrNXo03BUg4CUJZGAWs22Q&s",
       "url": "https://dark-band-57bd.sagarsutradhar046.workers.dev/playlist.m3u"
-    },{
-      "type": "web",
-      "name": "BIGGBOSS",
-      "logo": "https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/file_00000000167481f8a7756ae43d167430.png",
-      "url": "https://raw.githubusercontent.com/Sagar878796/Big-boss-updared/refs/heads/main/biggboss.m3u"
-    }, 
+    } 
    
     {
       "type": "web",
