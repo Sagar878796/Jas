@@ -1,12 +1,12 @@
 
 {    
   
-  "hero_bg": "https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/th.webp",
+  "hero_bg": "https://dashboard.enlivetrips.com/storage/package-banner/1c020bf381.jpg",
   "ad_config": {
     "enabled": true,
     "ad_url": "",
-    "interval_minutes": 50,
-    "max_ads_per_day": 10,
+    "interval_minutes": 180,
+    "max_ads_per_day": 3,
     "skip_seconds": 7
   },
 
@@ -20,12 +20,41 @@
   },
 
   "sections": [
+  {
+      "type": "playlist",
+      "name": "TATASKY PORTAL",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQP3-s4kbkClCxN5uxA_jKeYWUjfLFL_ddG3E4wHuFyPQ&s",
+      "url": "https://kashurstb.pages.dev/amairaM3u/tataccvc"
+    },
+    
+    {
+      "type": "playlist",
+      "name": "DITTO PORTAL",
+      "logo": "https://img-cdn.publive.online/fit-in/640x430/filters:format(webp)/afaqs/media/post_attachments/9c3d430c7f63b13a80801391cdf0d55fa916d7308e926936c325fcd9bd3d6fb4.jpg",
+      "url": "https://df6d.short.gy/xccdto.m3u"
+    },
+    {
+      "type": "playlist",
+      "name": "ITALIAN TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQJTTYbJ5Pu-wzS5K1kw2hWCptWFxOJ2cEq3t5bFKbhfA&s=10",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/it.m3u"
+    },
+    
+    
     {
       "type": "playlist",
       "name": "PANCHAYAT S5",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTPAuredIEY3mJFAea-W-rsDCRa0pfGczWW78tLo4OSrMFgZAAv1jHuvQA&s=10",
       "url": "https://kashurstb.pages.dev/kashurstb/ps5.m3u"
     },
+     
+{
+      "type": "playlist",
+      "name": "SPANISH TV",
+      "logo": "https://play-lh.googleusercontent.com/n8MlZlK5vYuaMZ6fSvTJhJoECZgZXEeCJ6SoDbeNo06XkeeBctQMlqZoFvtD592L2tuaFvfNddx12y1wEADuaw",
+      "url": "https://kashurstb.pages.dev/merger?urls=https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/es.m3u$https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/es_pluto.m3u$https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/es_rakuten.m3u$https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/es_samsung.m3u"
+    },
+    
     {
       "type": "playlist",
       "name": "LIVE EVENTS",
@@ -34,27 +63,39 @@
     },
     {
       "type": "playlist",
+      "name": "US SMSG TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeN7ikLBNL0uD5tqHapAHsGbAxy40yfKQE4PpM-qn5Ncz2CGu-UF9KqOsX&s=10",
+      "url": "https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/us_samsung.m3u"
+    },
+    {
+      "type": "playlist",
       "name": "SPORTS CHI",
-      "logo":  " https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/file_00000000167481f8a7756ae43d167430.png",
-      "url": "https://raw.githubusercontent.com/Sagar878796/Big-boss-updared/refs/heads/main/biggboss.m3u"
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4XLofd8XbrnsnAQa2BIj2407xbxjSr_Wj4vj6Q4tEZ0FON89HzQ3tKds7&s=10",
+      "url": "https://raw.githubusercontent.com/ndkhoams/iptv/refs/heads/main/thethao.m3u"
     },
     {
       "type": "playlist",
-      "name": "BIG_BOSS LIVE",
-      "logo": "https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/file_00000000167481f8a7756ae43d167430.png",
-      "url": "https://raw.githubusercontent.com/Sagar878796/Big-boss-updared/refs/heads/main/biggboss.m3u"
+      "name": "INDIAN LCL",
+      "logo": "https://www.ibef.org/uploads/blog/television_12.jpg",
+      "url": "https://kashurstb.pages.dev/merger?urls=https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/in.m3u$https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/in_distro.m3u$https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/in_doordarshan.m3u$https://github.com/iptv-org/iptv/raw/refs/heads/master/streams/in_pishow.m3u$https://raw.githubusercontent.com/iptv-org/iptv/refs/heads/master/streams/in_samsung.m3u"
     },
     {
       "type": "playlist",
-      "name": "MOVIES & WEB SERIES",
-      "logo": "https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/file_00000000db5482118b92a2bdaa55e9ee.png",
-      "url": "https://raw.githubusercontent.com/Sagar878796/Web-series-1/refs/heads/main/playlist.m3u"
+      "name": "SAMSUNG TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStV9_vIoxgMj20dV1-16Wondtsqw_fXESvVJ6uXIAIOHgzLoFXA4A86oQ&s=10",
+      "url": "https://github.com/mazinkaiser65/m3u-playlists/raw/refs/heads/main/playlists/samsungtvplus_all.m3u"
+    },
+    {
+      "type": "playlist",
+      "name": "GH TV",
+      "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ60pYiU6eHdqB4Sognre35uOA4YkXKxG0tNGAfmPC1v9uhCp9qj2nXuMM&s=10",
+      "url": "https://raw.githubusercontent.com/RickLlamador/iptvchannel/refs/heads/main/alltvgh.m3u"
     },
      {
       "type": "playlist",
-      "name": "JIOTV+",
-      "logo": "https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/file_000000009ea08211ae5d4f3ddd567a22.png",
-      "url": "https://sflex.fun/Artl-Digital/playlist.php"
+      "name": "CHINESE",
+      "logo": "https://thumbs.dreamstime.com/b/iptv-badge-icon-logo-vector-stock-illustration-180182437.jpg",
+      "url": "https://raw.githubusercontent.com/wei90812/iptv-api/refs/heads/master/output/result.m3u"
     },
     {
       "type": "playlist",
@@ -72,10 +113,12 @@
       "type": "playlist",
       "name": "JIO TV",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTfgdl8rtrfcKW_0MjUPEluCrNXo03BUg4CUJZGAWs22Q&s",
-      "url": "https://dark-band
-     {
+      "url": "https://jiobkl.ytzinadabaad.workers.dev/"
+    },
+   
+    {
       "type": "web",
-      "name": "BIGGBOSS LIVE",
+      "name": "BIGGBOSS",
       "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRf3ue3_oLUQRml9ae82TPx1-WJIQF2UjWB3VKQJ_lwcw&s",
       "url": "https://playdrive.vip/e/AQATj7UAAr667g/s-20/"
     }
