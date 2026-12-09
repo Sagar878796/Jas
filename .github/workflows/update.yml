@@ -1,0 +1,81 @@
+
+name: Update Big Boss Playlist
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Fetch and Filter Big Boss
+        run: |
+          python - <<'PY'
+          import urllib.request
+          import re
+
+          source = "https://df6d.short.gy/xccdto.m3u"
+
+          req = urllib.request.Request(
+              source,
+              headers={"User-Agent": "Mozilla/5.0"}
+          )
+
+          with urllib.request.urlopen(req, timeout=60) as response:
+              content = response.read().decode("utf-8", errors="replace")
+
+          lines = content.splitlines()
+          output = ["#EXTM3U"]
+          entry = []
+
+          def save_entry():
+              if not entry:
+                  return
+              metadata = " ".join(entry).lower()
+              if re.search(r"big[\s_-]*boss", metadata):
+                  output.extend(entry)
+
+          for line in lines:
+              line = line.strip()
+              if not line:
+                  continue
+
+              if line.startswith("#EXTINF"):
+                  save_entry()
+                  entry = [line]
+              elif entry:
+                  entry.append(line)
+
+          save_entry()
+
+          if len(output) == 1:
+              raise SystemExit("No Big Boss channels found!")
+
+          with open("biggboss.m3u", "w", encoding="utf-8") as f:
+              f.write("\n".join(output) + "\n")
+
+          print("Big Boss playlist updated!")
+          print("Channels:", sum(x.startswith("#EXTINF") for x in output))
+          PY
+
+      - name: Commit Playlist
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add biggboss.m3u
+          git diff --cached --quiet || git commit -m "Auto update Big Boss playlist"
+          git push
