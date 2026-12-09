@@ -52,9 +52,9 @@
     },
      {
       "type": "playlist",
-      "name": "CHINESE",
-      "logo": "https://thumbs.dreamstime.com/b/iptv-badge-icon-logo-vector-stock-illustration-180182437.jpg",
-      "url": "https://raw.githubusercontent.com/wei90812/iptv-api/refs/heads/master/output/result.m3u"
+      "name": "JIOTV+",
+      "logo": "https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/file_000000009ea08211ae5d4f3ddd567a22.png",
+      "url": "https://sflex.fun/Artl-Digital/playlist.php"
     },
     {
       "type": "playlist",
