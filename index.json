@@ -1,10 +1,10 @@
 
 {    
   
-  "hero_bg": "https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/th.webp",
+  "hero_bg": "https://raw.githubusercontent.com/Sagar878796/Jas/refs/heads/main/IMG_20261219_141149_049.jpg",
   "ad_config": {
     "enabled": true,
-    "ad_url": "",
+    "ad_url": "https://mix.drmlive.net/mix/star-3.m3u8?audio=hin",
     "interval_minutes": 180,
     "max_ads_per_day": 3,
     "skip_seconds": 7
